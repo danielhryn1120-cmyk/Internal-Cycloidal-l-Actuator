@@ -6,7 +6,7 @@ created_at: 2026-11-29
 total_time: 24h
 ---
 
-## November 29, 2026: <Research and Finding Inspiration>
+## November 29, 2026: Research and Finding Inspiration
 
 <the actual journal content! what you did, some interesting findings, etc.>
 

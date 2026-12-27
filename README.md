@@ -1,2 +1,2 @@
 # Internal-Cycloidal-l-Actuator
-This is a powerful compact cycloidal actuator that has a Quasi Direct Drive reduction and is optimized for space efficiency while still being powerful enough to power large bipedal or quadruped robots.
+This is a powerful compact cycloidal actuator that has a Quasi Direct Drive reduction and is optimized for space and efficiency while still being powerful enough to power large bipedal or quadruped robots. I am making it with a friend to learn how to wrap motor stators with copper windings, to design more advanced PCB boards using KiCad, and to develop an optimal reducer for future projects(bipedal???).

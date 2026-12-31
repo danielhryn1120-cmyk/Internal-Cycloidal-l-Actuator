@@ -24,7 +24,7 @@ Before we could start to design everything in CAD we realized first we would hav
 
 ## December 5, 2026: Continuing the Design of the Actuator
 
-To begin to continue forming the design of the actuator we sourced measurements of COTS parts in our BOM and designed models of them in Onshape. For example, the design of the stator, stator magnets, and some bearings had to be made instead of sourced from online libraries. We used the knowledge of these measurements and models to design the rest of the actuator. As the prior tasks were essentially the perquisite to the design the next thing that had to be done was to actually the gearbox. First we made holes to fit the output shaft while accounting for the eccentric rotation as well as creating the center bore before extruding. Following this was creating the crankshaft
+To begin to continue forming the design of the actuator we sourced measurements of COTS parts in our BOM and designed models of them in Onshape. For example, the design of the stator, stator magnets, and some bearings had to be made instead of sourced from online libraries. We used the knowledge of these measurements and models to design the rest of the actuator. As the prior tasks were essentially the perquisite to the design the next thing that had to be done was to actually the gearbox. First was the cycloidal disk as se made holes to fit the output shaft while accounting for the eccentric rotation as well as creating the center bore before extruding. Following this was creating the crankshaft which had to offset 2.5mm out of phase of the input shaft by 180 degree.
 
 
 

@@ -22,6 +22,11 @@ Before we could start to design everything in CAD we realized first we would hav
 **Total time spent: 6h**
 
 
+## December 5, 2026: Continuing the Design of the Actuator
+
+To begin to continue forming the design of the actuator we sourced measurements of COTS parts in our BOM and designed models of them in Onshape. For example, the design of the stator, stator magnets, and some bearings had to be made instead of sourced from online libraries. We used the knowledge of these measurements and models to design the rest of the actuator. When we designed the disks for the gearbox, we noticed that when you have two identical disks the gearbox locks up, we first noticed this once we put together some of the mates in CAD. At first, we thought that  
+
+
 
 
 

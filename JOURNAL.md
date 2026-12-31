@@ -1,4 +1,4 @@
----
+re---
 title: Internal Cycloidal Actuator
 github: https://github.com/danielhryn1120-cmyk/Internal-Cycloidal-l-Actuator
 description: This is a powerful compact cycloidal actuator that has a Quasi Direct Drive reduction and is optimized for space and efficiency while still being powerful enough to power large bipedal or quadruped robots. I am building it to learn how to wrap motor stators with copper windings, to design more advanced PCB boards using KiCad, and to develop an optimal reducer for future projects(bipedal???).
@@ -24,7 +24,7 @@ Before we could start to design everything in CAD we realized first we would hav
 
 ## December 5, 2026: Continuing the Design of the Actuator
 
-To begin to continue forming the design of the actuator we sourced measurements of COTS parts in our BOM and designed models of them in Onshape. For example, the design of the stator, stator magnets, and some bearings had to be made instead of sourced from online libraries. We used the knowledge of these measurements and models to design the rest of the actuator. When we designed the disks for the gearbox, we noticed that when you have two identical disks the gearbox locks up, we first noticed this once we put together some of the mates in CAD. At first, we thought that  
+To begin to continue forming the design of the actuator we sourced measurements of COTS parts in our BOM and designed models of them in Onshape. For example, the design of the stator, stator magnets, and some bearings had to be made instead of sourced from online libraries. We used the knowledge of these measurements and models to design the rest of the actuator. As the prior tasks were essentially the perquisite to the design the next thing that had to be done was to actually the gearbox. First we made holes to fit the output shaft while accounting for the eccentric rotation as well as creating the center bore before extruding. Following this was creating the crankshaft
 
 
 

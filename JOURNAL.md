@@ -12,13 +12,14 @@ We gained inspiration for the project as we looked at the actuators on the serie
 
 at least 1 picture of where you're currently at! the more the better>
 
-**Total time spent: 2h**
+**Total time spent: 4h**
 
 
 ## November 29, 2026: Sourcing parts and initial design
 
 Before we could start to design everything in CAD we realized first we would have to find suitable parts that could fit an internal gearbox. Early on we knew we wanted a outrunner based on the added inertia for a comparable weight at low rpm as well as a more workable amount of space inside the stator to fit internal components. In the end we chose a 10020 size stator which was 100mm in diameter and 20mm in height, hence the name. This choice left us with slightly less then 80mm for the inner diameter which gave us enough space to use larger bearings that wouldn't compromise strength or performance. With this in mind we generated a cyclodial profile as to guide our choices in the following parts as they would need to be fully contained within the cyclodial disk. Through our experience with cyclodial drives in our research we decided to have 2.5mm of eccentricity. The reason behind was because it would shape a lot of the properties of our actuator and we thought it was a good balance between higher torque capability alongside a lower contact stress at the cost of higher vibrations and input shaft constraints. This is due to a larger offset which could be difficult at smaller sizes as a larger camshaft would be needed. This choice shaped the rest of our selection of parsts such as bearings and screws as to use up as much of the remaining space without removing too much material from the disk. This constraint was also important in determining the base diameter of the cyclodial profile to accommodate the 9 pins and 8 lobes while providing sufficient internal space. The pins or roller diameter like the eccentricity also played a role as likewise a larger diameter meant lower contact stress as well as improving stiffness as it would for expanding the eccentricity of the disk.
 
+**Total time spent: 6h**
 
 
 

@@ -1,4 +1,4 @@
----
+#---
 title: Internal Cycloidal Actuator
 github: https://github.com/danielhryn1120-cmyk/Internal-Cycloidal-l-Actuator
 description: This is a powerful compact cycloidal actuator that has a Quasi Direct Drive reduction and is optimized for space and efficiency while still being powerful enough to power large bipedal or quadruped robots. I am building it to learn how to wrap motor stators with copper windings, to design more advanced PCB boards using KiCad, and to develop an optimal reducer for future projects(bipedal???).
@@ -28,5 +28,9 @@ To begin to continue forming the design of the actuator we sourced measurements 
 
 **Total time spent: 10h**
 
+
+## December 8, 2026: Initial Prototyping##
+
+As we finished the design of the parts by adding the outer casing that would hold everything to together with bearings that restrict the movement of the output and input and is connected to the stator. Following the last part of the initial prototype meant we could assemble the actuactor in CAD and see how they would fit while ensuring there was the proper tolerance for parts to fit.
 
 

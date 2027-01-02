@@ -29,7 +29,7 @@ To begin to continue forming the design of the actuator we sourced measurements 
 **Total time spent: 10h**
 
 
-## December 8, 2026: Initial Prototyping##
+## December 8, 2026: Initial Prototyping
 
 As we finished the design of the parts by adding the outer casing that would hold everything together with bearings that restrict the movement of the output and input and is connected to the stator. Following the last part of the initial prototype meant we could assemble the actuactor in CAD and see how they would fit while ensuring there was the proper tolerance for parts to fit.
 
